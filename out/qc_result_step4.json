@@ -1,0 +1,134 @@
+{
+  "unit_id": "unit_1775405835",
+  "timestamp": "2026-04-05 09:17:15",
+  "features": {
+    "L_latency_ms": 0.041666666666666664,
+    "L_bass_db": 16.81254768371582,
+    "L_lowmid_db": -4.781094074249268,
+    "L_presence_db": -6.064117431640625,
+    "L_treble_db": -6.232221603393555,
+    "L_tilt_db_per_oct": -1.5281880454738328,
+    "L_fr_var_db": 38.65452575683594,
+    "L_flatness": 0.7425151780743283,
+    "L_leakage_proxy_db": 11.633870370451936,
+    "L_late_energy_ratio_db": 7.6371440854956765,
+    "L_snr_proxy_db": -0.23797226046536218,
+    "R_latency_ms": 0.0625,
+    "R_bass_db": 6.884664058685303,
+    "R_lowmid_db": -6.139111518859863,
+    "R_presence_db": -2.2277848720550537,
+    "R_treble_db": 5.609035968780518,
+    "R_tilt_db_per_oct": 2.81119596404594,
+    "R_fr_var_db": 51.38905334472656,
+    "R_flatness": 0.7540889497469735,
+    "R_leakage_proxy_db": 11.595585353050051,
+    "R_late_energy_ratio_db": 8.574287145122494,
+    "R_snr_proxy_db": -1.387230658607626,
+    "delay_mismatch_ms": 0.020833333333333336,
+    "tilt_diff_db_per_oct": 4.339384009519772,
+    "bass_mismatch_db": 9.927883625030518,
+    "lowmid_mismatch_db": 1.3580174446105957,
+    "presence_mismatch_db": 3.8363325595855713,
+    "treble_mismatch_db": 11.841257572174072,
+    "fr_var_max_db": 51.38905334472656,
+    "leakage_proxy_max_db": 11.633870370451936,
+    "late_energy_ratio_max_db": 8.574287145122494,
+    "snr_proxy_min_db": -1.387230658607626,
+    "latency_diff_signed_ms": -0.020833333333333336,
+    "tilt_diff_signed_db_per_oct": -4.339384009519772,
+    "bass_diff_signed_db": 9.927883625030518,
+    "lowmid_diff_signed_db": 1.3580174446105957,
+    "presence_diff_signed_db": -3.8363325595855713,
+    "treble_diff_signed_db": -11.841257572174072,
+    "fr_var_diff_signed_db": -12.734527587890625,
+    "flatness_diff_signed": -0.011573771672645172,
+    "snr_diff_signed_db": 1.1492583981422637,
+    "leakage_diff_signed_db": 0.0382850174018845,
+    "late_energy_diff_signed_db": -0.9371430596268171,
+    "spectral_mismatch_sum_db": 26.963491201400757,
+    "spectral_mismatch_max_db": 11.841257572174072,
+    "channel_quality_gap_db": 52.77628400333419
+  },
+  "guardrails": {
+    "verdict": "FAIL",
+    "num_fail_reasons": 4,
+    "num_warning_reasons": 3,
+    "fail_reasons": [
+      "Spectral tilt mismatch too high: 4.339 dB/oct (limit 3.000 dB/oct)",
+      "Bass-band mismatch too high: 9.928 dB (limit 8.000 dB)",
+      "Treble-band mismatch too high: 11.841 dB (limit 8.000 dB)",
+      "Frequency-response variance too high: 51.389 (limit 45.000)"
+    ],
+    "warning_reasons": [
+      "Leakage proxy elevated: 11.634 dB (warning above 10.000 dB)",
+      "Late-energy/distortion proxy elevated: 8.574 dB (warning above 8.000 dB)",
+      "SNR proxy is low: -1.387 dB (warning below 0.000 dB)"
+    ],
+    "spec": {
+      "delay_mismatch_ms_max": 1.0,
+      "tilt_diff_db_per_oct_max": 3.0,
+      "bass_mismatch_db_max": 8.0,
+      "presence_mismatch_db_max": 6.0,
+      "treble_mismatch_db_max": 8.0,
+      "fr_var_max_db_max": 45.0,
+      "leakage_proxy_max_db_warn": 10.0,
+      "late_energy_ratio_max_db_warn": 8.0,
+      "snr_proxy_min_db_warn": 0.0
+    },
+    "feature_snapshot": {
+      "delay_mismatch_ms": 0.020833333333333336,
+      "tilt_diff_db_per_oct": 4.339384009519772,
+      "bass_mismatch_db": 9.927883625030518,
+      "lowmid_mismatch_db": 1.3580174446105957,
+      "presence_mismatch_db": 3.8363325595855713,
+      "treble_mismatch_db": 11.841257572174072,
+      "fr_var_max_db": 51.38905334472656,
+      "leakage_proxy_max_db": 11.633870370451936,
+      "late_energy_ratio_max_db": 8.574287145122494,
+      "snr_proxy_min_db": -1.387230658607626
+    }
+  },
+  "ai_used": true,
+  "screening_model": {
+    "pred_label": "DEFECT",
+    "defect_probability": 0.7377360880737763,
+    "pass_probability": 0.2622639119262237,
+    "probabilities": {
+      "DEFECT": 0.7377360880737763,
+      "PASS": 0.2622639119262237
+    },
+    "defect_threshold": 0.55,
+    "abstain_margin": 0.07,
+    "accepted": true,
+    "distance_to_threshold": 0.18773608807377629
+  },
+  "triage_model": {
+    "pred_label": "DELAY",
+    "probabilities": {
+      "COMPLEX": 0.003046414121032313,
+      "DELAY": 0.912498791785419,
+      "EQ_TILT": 0.028569179244762325,
+      "XTALK": 0.055885614848786375
+    }
+  },
+  "severities": {
+    "delay_ms": 2.9160849419958668,
+    "tilt_db_per_oct": -0.377036739122042,
+    "xtalk_db": -32.03802367931054
+  },
+  "explainability": {
+    "method": "SHAP TreeExplainer on binary_rf",
+    "top_features": [
+      {
+        "name": "delay_mismatch_ms",
+        "shap": 0.012708557533646586
+      },
+      {
+        "name": "latency_diff_signed_ms",
+        "shap": -0.01270855753364658
+      }
+    ]
+  },
+  "verdict": "FAIL",
+  "explanation": "ML screener flags the unit as DEFECT."
+}

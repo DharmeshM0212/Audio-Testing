@@ -1,0 +1,39 @@
+{
+  "verdict": "FAIL",
+  "num_fail_reasons": 4,
+  "num_warning_reasons": 3,
+  "fail_reasons": [
+    "Spectral tilt mismatch too high: 4.339 dB/oct (limit 3.000 dB/oct)",
+    "Bass-band mismatch too high: 9.928 dB (limit 8.000 dB)",
+    "Treble-band mismatch too high: 11.841 dB (limit 8.000 dB)",
+    "Frequency-response variance too high: 51.389 (limit 45.000)"
+  ],
+  "warning_reasons": [
+    "Leakage proxy elevated: 11.634 dB (warning above 10.000 dB)",
+    "Late-energy/distortion proxy elevated: 8.574 dB (warning above 8.000 dB)",
+    "SNR proxy is low: -1.387 dB (warning below 0.000 dB)"
+  ],
+  "spec": {
+    "delay_mismatch_ms_max": 1.0,
+    "tilt_diff_db_per_oct_max": 3.0,
+    "bass_mismatch_db_max": 8.0,
+    "presence_mismatch_db_max": 6.0,
+    "treble_mismatch_db_max": 8.0,
+    "fr_var_max_db_max": 45.0,
+    "leakage_proxy_max_db_warn": 10.0,
+    "late_energy_ratio_max_db_warn": 8.0,
+    "snr_proxy_min_db_warn": 0.0
+  },
+  "feature_snapshot": {
+    "delay_mismatch_ms": 0.020833333333333336,
+    "tilt_diff_db_per_oct": 4.339384009519772,
+    "bass_mismatch_db": 9.927883625030518,
+    "lowmid_mismatch_db": 1.3580174446105957,
+    "presence_mismatch_db": 3.8363325595855713,
+    "treble_mismatch_db": 11.841257572174072,
+    "fr_var_max_db": 51.38905334472656,
+    "leakage_proxy_max_db": 11.633870370451936,
+    "late_energy_ratio_max_db": 8.574287145122494,
+    "snr_proxy_min_db": -1.387230658607626
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "manual_binary_balanced_accuracy": 0.4670888704318937,
+  "ml_binary_balanced_accuracy": 0.6332018272425249,
+  "ml_accepted_balanced_accuracy": 0.6917270531400965,
+  "accepted_case_coverage": 0.8282828282828283,
+  "manual_triage_balanced_accuracy": 0.2090909090909091,
+  "ml_triage_balanced_accuracy": 0.5405844155844155,
+  "binary_uplift_over_guardrails": 0.16611295681063126,
+  "triage_uplift_over_guardrails": 0.3314935064935064,
+  "roc_auc": 0.6965323920265781,
+  "pr_auc": 0.7620322042834766
+}
